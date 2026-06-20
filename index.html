@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Leandro & Valentina — ¡Nos Casamos!</title>
+  <meta name="description" content="Acompáñanos a celebrar nuestro casamiento el 7 de noviembre de 2026. Encuentra aquí toda la información, ubicación y confirma tu asistencia.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,300;0,400;0,600;1,300&family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- Hero Section -->
+  <header class="hero">
+    <div class="hero-content animate-fade-in">
+      <p class="hero-subtitle">¡Nos Casamos!</p>
+      <h1 class="hero-names">Leandro <span>&</span> Valentina</h1>
+      <p class="hero-date">7 de Noviembre de 2026</p>
+      
+      <!-- Cuenta Regresiva -->
+      <div class="countdown-container" id="countdown">
+        <div class="countdown-box">
+          <span class="countdown-number" id="days">00</span>
+          <span class="countdown-label">Días</span>
+        </div>
+        <div class="countdown-box">
+          <span class="countdown-number" id="hours">00</span>
+          <span class="countdown-label">Hs</span>
+        </div>
+        <div class="countdown-box">
+          <span class="countdown-number" id="minutes">00</span>
+          <span class="countdown-label">Min</span>
+        </div>
+        <div class="countdown-box">
+          <span class="countdown-number" id="seconds">00</span>
+          <span class="countdown-label">Seg</span>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <!-- Flor/Detalle Separador -->
+  <svg class="flower-divider" viewBox="0 0 100 100" xmlns="http://www.w3.org/2000/svg">
+    <path d="M50 15 C52 35, 68 37, 50 50 C32 37, 48 35, 50 15 Z" />
+    <path d="M50 85 C52 65, 68 63, 50 50 C32 63, 48 65, 50 85 Z" />
+    <path d="M15 50 C35 52, 37 68, 50 50 C37 32, 35 48, 15 50 Z" />
+    <path d="M85 50 C65 52, 63 68, 50 50 C63 32, 65 48, 85 50 Z" />
+    <circle cx="50" cy="50" r="4" />
+  </svg>
+
+  <!-- Detalles del Evento -->
+  <section id="detalles">
+    <h2 class="section-title">El Evento</h2>
+    <p class="section-subtitle">Queremos compartir con vos este momento tan especial</p>
+    
+    <div class="cards-grid">
+      <!-- Ceremonia -->
+      <div class="card">
+        <div class="card-icon">⛪</div>
+        <h3 class="card-title">Ceremonia</h3>
+        <p class="card-detail">La ceremonia religiosa se llevará a cabo a las 18:30 hs en la Parroquia Nuestra Señora del Socorro.</p>
+        <p class="card-detail"><strong>Dirección:</strong> Junín 1430, Recoleta</p>
+        <a href="https://maps.google.com" target="_blank" rel="noopener noreferrer" class="btn btn-secondary">Cómo llegar</a>
+      </div>
+
+      <!-- Fiesta -->
+      <div class="card">
+        <div class="card-icon">🥂</div>
+        <h3 class="card-title">Fiesta</h3>
+        <p class="card-detail">Después de dar el sí, ¡celebramos con todo! Te esperamos a partir de las 20:00 hs en el Salón El Hornero.</p>
+        <p class="card-detail"><strong>Dirección:</strong> Av. de los Ombúes 220, Palermo</p>
+        <a href="https://maps.google.com" target="_blank" rel="noopener noreferrer" class="btn btn-secondary">Cómo llegar</a>
+      </div>
+
+      <!-- Vestimenta -->
+      <div class="card">
+        <div class="card-icon">👔</div>
+        <h3 class="card-title">Código de Vestimenta</h3>
+        <p class="card-detail">La etiqueta para nuestro casamiento es <strong>Elegante</strong>.</p>
+        <p class="card-detail">Los hombres de traje y las mujeres de vestido largo o media tarde.</p>
+        <p class="card-detail">¡Ven preparado para bailar toda la noche!</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Regalos -->
+  <section id="regalos" style="text-align: center; background-color: #faf7f2; border-top: 1px solid rgba(197,168,128,0.15); border-bottom: 1px solid rgba(197,168,128,0.15);">
+    <div style="max-width: 600px; margin: 0 auto;">
+      <h2 class="section-title">Regalos</h2>
+      <p class="section-subtitle" style="margin-bottom: 2rem;">Tu presencia es nuestro mejor regalo. Pero si deseas hacernos un obsequio, puedes colaborar con nuestra luna de miel.</p>
+      <div class="card" style="width: 100%; max-width: 500px; margin: 0 auto; background: var(--bg-primary);">
+        <p class="card-detail"><strong>CBU:</strong> 0000003100012345678901</p>
+        <p class="card-detail"><strong>Alias:</strong> leandro.y.valentina.boda</p>
+        <p class="card-detail"><strong>Banco:</strong> Banco Galicia</p>
+        <button id="btnCopiarCbu" class="btn" style="margin-top: 1rem;">Copiar Alias</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- RSVP -->
+  <section id="rsvp">
+    <div class="rsvp-section">
+      <h2 class="section-title" style="margin-bottom: 1rem;">Confirmación de Asistencia</h2>
+      <p class="section-subtitle" style="margin-bottom: 3rem;">Por favor, dinos si vas a poder acompañarnos antes del 15 de Octubre.</p>
+      
+      <form class="rsvp-form" id="rsvpForm">
+        <div class="form-row">
+          <div class="form-group">
+            <label for="inputName">Nombre y Apellido</label>
+            <input type="text" id="inputName" required placeholder="Ej: Juan Pérez">
+          </div>
+          <div class="form-group">
+            <label for="selectAsistencia">¿Asistirás?</label>
+            <select id="selectAsistencia" required>
+              <option value="" disabled selected>Selecciona una opción</option>
+              <option value="si">Sí, ¡con gusto!</option>
+              <option value="no">No podré asistir</option>
+            </select>
+          </div>
+        </div>
+        
+        <div class="form-row">
+          <div class="form-group">
+            <label for="selectMenu">Menú Especial</label>
+            <select id="selectMenu">
+              <option value="general">Menú General</option>
+              <option value="vegetariano">Vegetariano</option>
+              <option value="vegano">Vegano</option>
+              <option value="celiaco">Celíaco</option>
+            </select>
+          </div>
+          <div class="form-group">
+            <label for="inputEmail">Correo Electrónico</label>
+            <input type="email" id="inputEmail" required placeholder="tuemail@ejemplo.com">
+          </div>
+        </div>
+
+        <div class="form-group">
+          <label for="textareaMensaje">Mensaje para los novios (Opcional)</label>
+          <textarea id="textareaMensaje" rows="3" placeholder="Déjanos un mensaje o dedicatoria especial..."></textarea>
+        </div>
+
+        <button type="submit" class="btn" style="align-self: center; margin-top: 1.5rem;">Enviar Confirmación</button>
+      </form>
+    </div>
+  </section>
+
+  <footer style="text-align: center; padding: 3rem; font-size: 0.85rem; color: var(--text-secondary); background-color: var(--bg-secondary);">
+    <p>Hecho con ❤️ para la boda de Leandro & Valentina</p>
+  </footer>
+
+  <!-- Toast de Notificaciones -->
+  <div class="toast" id="toastMessage">¡Copiado con éxito!</div>
+
+  <script src="app.js"></script>
+</body>
+</html>
